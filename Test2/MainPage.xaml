@@ -18,8 +18,8 @@
                 Style="{StaticResource Headline}"
                 SemanticProperties.HeadingLevel="Level1" />
 
-            <Label
-                Text="Welcome to &#10;.NET Multi-platform App UI"
+            <Label x:Name="gayLabel"
+                Text="Игра попробуй не стать геем"
                 Style="{StaticResource SubHeadline}"
                 SemanticProperties.HeadingLevel="Level2"
                 SemanticProperties.Description="Welcome to dot net Multi platform App U I" />
@@ -30,6 +30,16 @@
                 SemanticProperties.Hint="Counts the number of times you click"
                 Clicked="OnCounterClicked"
                 HorizontalOptions="Fill" />
+            <HorizontalStackLayout Spacing="10" VerticalOptions="Center" HorizontalOptions="Center">
+                <Label x:Name="switchLabel" 
+                    Text="Обычный режим" 
+                    VerticalOptions="Center" 
+                    FontSize="14" />
+                <Switch x:Name="isGay" 
+                    IsToggled="False" 
+                    Toggled="OnSwitchToggled"
+                    VerticalOptions="Center" />
+            </HorizontalStackLayout>
         </VerticalStackLayout>
     </ScrollView>
 

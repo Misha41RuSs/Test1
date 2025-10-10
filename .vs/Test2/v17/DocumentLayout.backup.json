@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Mikhail\\source\\repos\\Test2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{950E839C-C418-4503-83A5-CF8677BC6FDA}|Test2\\Test2.csproj|c:\\users\\mikhail\\source\\repos\\test2\\test2\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{950E839C-C418-4503-83A5-CF8677BC6FDA}|Test2\\Test2.csproj|solutionrelative:test2\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{950E839C-C418-4503-83A5-CF8677BC6FDA}|Test2\\Test2.csproj|c:\\users\\mikhail\\source\\repos\\test2\\test2\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{950E839C-C418-4503-83A5-CF8677BC6FDA}|Test2\\Test2.csproj|solutionrelative:test2\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{950E839C-C418-4503-83A5-CF8677BC6FDA}|Test2\\Test2.csproj|c:\\users\\mikhail\\source\\repos\\test2\\test2\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{950E839C-C418-4503-83A5-CF8677BC6FDA}|Test2\\Test2.csproj|solutionrelative:test2\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{950E839C-C418-4503-83A5-CF8677BC6FDA}|Test2\\Test2.csproj|c:\\users\\mikhail\\source\\repos\\test2\\test2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{950E839C-C418-4503-83A5-CF8677BC6FDA}|Test2\\Test2.csproj|solutionrelative:test2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{950E839C-C418-4503-83A5-CF8677BC6FDA}|Test2\\Test2.csproj|c:\\users\\mikhail\\source\\repos\\test2\\test2\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{950E839C-C418-4503-83A5-CF8677BC6FDA}|Test2\\Test2.csproj|solutionrelative:test2\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,7 +50,33 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mikhail\\source\\repos\\Test2\\Test2\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Test2\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Mikhail\\source\\repos\\Test2\\Test2\\MainPage.xaml.cs",
+              "RelativeToolTip": "Test2\\MainPage.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T11:51:37.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Mikhail\\source\\repos\\Test2\\Test2\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Test2\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Mikhail\\source\\repos\\Test2\\Test2\\MainPage.xaml",
+              "RelativeToolTip": "Test2\\MainPage.xaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-10T11:50:05.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\Mikhail\\source\\repos\\Test2\\Test2\\App.xaml",
               "RelativeDocumentMoniker": "Test2\\App.xaml",
@@ -50,17 +84,18 @@
               "RelativeToolTip": "Test2\\App.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-10T09:20:52.467Z"
+              "WhenOpened": "2025-10-10T09:20:52.467Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "MauiProgram.cs",
               "DocumentMoniker": "C:\\Users\\Mikhail\\source\\repos\\Test2\\Test2\\MauiProgram.cs",
               "RelativeDocumentMoniker": "Test2\\MauiProgram.cs",
               "ToolTip": "C:\\Users\\Mikhail\\source\\repos\\Test2\\Test2\\MauiProgram.cs",
               "RelativeToolTip": "Test2\\MauiProgram.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-10T09:19:19.226Z",
               "EditorCaption": ""
