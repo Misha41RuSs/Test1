@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Test2.app
