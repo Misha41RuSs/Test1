@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36109.1 d17.14
+VisualStudioVersion = 17.14.36109.1
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test2", "Test2\Test2.csproj", "{950E839C-C418-4503-83A5-CF8677BC6FDA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaxiBot", "TaxiBot\TaxiBot.csproj", "{1F7D774D-AA18-41B7-8DD5-C935F4B7ACB5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaxiBackend", "TaxiBackend\TaxiBackend.csproj", "{DAEB813F-7C8F-4D68-9E84-E43D3697730F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,6 +21,14 @@ Global
 		{950E839C-C418-4503-83A5-CF8677BC6FDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{950E839C-C418-4503-83A5-CF8677BC6FDA}.Release|Any CPU.Build.0 = Release|Any CPU
 		{950E839C-C418-4503-83A5-CF8677BC6FDA}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{1F7D774D-AA18-41B7-8DD5-C935F4B7ACB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F7D774D-AA18-41B7-8DD5-C935F4B7ACB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F7D774D-AA18-41B7-8DD5-C935F4B7ACB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F7D774D-AA18-41B7-8DD5-C935F4B7ACB5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DAEB813F-7C8F-4D68-9E84-E43D3697730F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAEB813F-7C8F-4D68-9E84-E43D3697730F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAEB813F-7C8F-4D68-9E84-E43D3697730F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAEB813F-7C8F-4D68-9E84-E43D3697730F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

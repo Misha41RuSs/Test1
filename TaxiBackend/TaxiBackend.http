@@ -1,0 +1,11 @@
+@TaxiBackend_HostAddress = http://localhost:5007
+
+GET {{TaxiBackend_HostAddress}}
+Accept: application/json
+
+###
+
+GET {{TaxiBackend_HostAddress}}
+Accept: application/json
+
+###
