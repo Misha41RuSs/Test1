@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Test2.Views.RatingPage"
+             Title="Rate"
+             BackgroundColor="#F5F5F5">
+
+    <ScrollView>
+        <StackLayout Padding="30" Spacing="30">
+            
+            <!-- Header -->
+            <Frame BackgroundColor="#2E7D32" 
+                   CornerRadius="15" 
+                   Padding="20" 
+                   HasShadow="True">
+                <StackLayout>
+                    <Label Text="⭐" 
+                           FontSize="40" 
+                           HorizontalOptions="Center"/>
+                    
+                    <Label Text="{Binding RatingTitle}" 
+                           FontSize="24" 
+                           FontAttributes="Bold" 
+                           TextColor="White" 
+                           HorizontalOptions="Center"/>
+                    
+                    <Label Text="Rate your experience" 
+                           FontSize="16" 
+                           TextColor="White" 
+                           HorizontalOptions="Center" 
+                           Margin="0,5,0,0"/>
+                </StackLayout>
+            </Frame>
+
+            <!-- Rating Stars -->
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   Padding="30" 
+                   HasShadow="True">
+                <StackLayout Spacing="20">
+                    
+                    <Label Text="Overall Rating" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#333" 
+                           HorizontalOptions="Center"/>
+                    
+                    <StackLayout Orientation="Horizontal" 
+                                 HorizontalOptions="Center" 
+                                 Spacing="10">
+                        <Button x:Name="Star1" 
+                                Text="☆" 
+                                FontSize="30" 
+                                BackgroundColor="Transparent" 
+                                TextColor="#FFD700" 
+                                Clicked="OnStarClicked" 
+                                CommandParameter="1"/>
+                        <Button x:Name="Star2" 
+                                Text="☆" 
+                                FontSize="30" 
+                                BackgroundColor="Transparent" 
+                                TextColor="#FFD700" 
+                                Clicked="OnStarClicked" 
+                                CommandParameter="2"/>
+                        <Button x:Name="Star3" 
+                                Text="☆" 
+                                FontSize="30" 
+                                BackgroundColor="Transparent" 
+                                TextColor="#FFD700" 
+                                Clicked="OnStarClicked" 
+                                CommandParameter="3"/>
+                        <Button x:Name="Star4" 
+                                Text="☆" 
+                                FontSize="30" 
+                                BackgroundColor="Transparent" 
+                                TextColor="#FFD700" 
+                                Clicked="OnStarClicked" 
+                                CommandParameter="4"/>
+                        <Button x:Name="Star5" 
+                                Text="☆" 
+                                FontSize="30" 
+                                BackgroundColor="Transparent" 
+                                TextColor="#FFD700" 
+                                Clicked="OnStarClicked" 
+                                CommandParameter="5"/>
+                    </StackLayout>
+                    
+                    <Label x:Name="RatingLabel" 
+                           Text="Tap a star to rate" 
+                           FontSize="16" 
+                           TextColor="#666" 
+                           HorizontalOptions="Center"/>
+                </StackLayout>
+            </Frame>
+
+            <!-- Rating Categories -->
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   Padding="20" 
+                   HasShadow="True">
+                <StackLayout Spacing="15">
+                    
+                    <Label Text="Rate by Category" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#333"/>
+                    
+                    <!-- Punctuality -->
+                    <StackLayout>
+                        <Label Text="Punctuality" 
+                               FontSize="16" 
+                               TextColor="#333"/>
+                        <StackLayout Orientation="Horizontal" 
+                                     Spacing="5">
+                            <Button x:Name="Punct1" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Punct1"/>
+                            <Button x:Name="Punct2" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Punct2"/>
+                            <Button x:Name="Punct3" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Punct3"/>
+                            <Button x:Name="Punct4" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Punct4"/>
+                            <Button x:Name="Punct5" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Punct5"/>
+                        </StackLayout>
+                    </StackLayout>
+
+                    <!-- Service Quality -->
+                    <StackLayout>
+                        <Label Text="Service Quality" 
+                               FontSize="16" 
+                               TextColor="#333"/>
+                        <StackLayout Orientation="Horizontal" 
+                                     Spacing="5">
+                            <Button x:Name="Service1" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Service1"/>
+                            <Button x:Name="Service2" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Service2"/>
+                            <Button x:Name="Service3" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Service3"/>
+                            <Button x:Name="Service4" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Service4"/>
+                            <Button x:Name="Service5" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Service5"/>
+                        </StackLayout>
+                    </StackLayout>
+
+                    <!-- Communication -->
+                    <StackLayout>
+                        <Label Text="Communication" 
+                               FontSize="16" 
+                               TextColor="#333"/>
+                        <StackLayout Orientation="Horizontal" 
+                                     Spacing="5">
+                            <Button x:Name="Comm1" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Comm1"/>
+                            <Button x:Name="Comm2" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Comm2"/>
+                            <Button x:Name="Comm3" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Comm3"/>
+                            <Button x:Name="Comm4" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Comm4"/>
+                            <Button x:Name="Comm5" 
+                                    Text="☆" 
+                                    FontSize="20" 
+                                    BackgroundColor="Transparent" 
+                                    TextColor="#FFD700" 
+                                    Clicked="OnCategoryStarClicked" 
+                                    CommandParameter="Comm5"/>
+                        </StackLayout>
+                    </StackLayout>
+                </StackLayout>
+            </Frame>
+
+            <!-- Comments -->
+            <Frame BackgroundColor="White" 
+                   CornerRadius="15" 
+                   Padding="20" 
+                   HasShadow="True">
+                <StackLayout Spacing="15">
+                    
+                    <Label Text="Comments" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#333"/>
+                    
+                    <Editor x:Name="CommentsEditor"
+                            Placeholder="Share your experience..."
+                            BackgroundColor="#F8F9FA"
+                            TextColor="#333"
+                            PlaceholderColor="#999"
+                            HeightRequest="100"/>
+                </StackLayout>
+            </Frame>
+
+            <!-- Submit Button -->
+            <Button x:Name="SubmitButton"
+                    Text="Submit Rating"
+                    BackgroundColor="#2E7D32"
+                    TextColor="White"
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    CornerRadius="25"
+                    HeightRequest="50"
+                    Clicked="OnSubmitRatingClicked"/>
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>

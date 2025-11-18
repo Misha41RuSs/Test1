@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "ut00tplNW7A=",
+  "dgSpecHash": "PhYjgYMA5Nk=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Mikhail\\source\\repos\\Test2\\TaxiBot\\TaxiBot.csproj",
+  "projectFilePath": "/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/TaxiBot.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Mikhail\\.nuget\\packages\\newtonsoft.json\\12.0.2\\newtonsoft.json.12.0.2.nupkg.sha512",
-    "C:\\Users\\Mikhail\\.nuget\\packages\\telegram.bot\\18.0.0\\telegram.bot.18.0.0.nupkg.sha512"
+    "/Users/misha/.nuget/packages/newtonsoft.json/12.0.2/newtonsoft.json.12.0.2.nupkg.sha512",
+    "/Users/misha/.nuget/packages/telegram.bot/18.0.0/telegram.bot.18.0.0.nupkg.sha512"
   ],
   "logs": []
 }

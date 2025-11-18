@@ -34,6 +34,7 @@
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/zh-Hans/Microsoft.Maui.Controls.resources.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/zh-Hant/Microsoft.Maui.Controls.resources.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/runtimeconfig.bin
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/CommunityToolkit.Mvvm.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/Microsoft.Extensions.Configuration.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/Microsoft.Extensions.Configuration.Abstractions.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/Microsoft.Extensions.DependencyInjection.dll

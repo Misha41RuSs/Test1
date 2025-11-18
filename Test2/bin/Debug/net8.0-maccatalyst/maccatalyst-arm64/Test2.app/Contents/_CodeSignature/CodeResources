@@ -47,6 +47,13 @@
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>MonoBundle/CommunityToolkit.Mvvm.dll</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			oqsulFVnM7C7ilbH956OoKNj+YTEmgrnV+MponOkV3Q=
+			</data>
+		</dict>
 		<key>MonoBundle/Microsoft.CSharp.dll</key>
 		<dict>
 			<key>hash2</key>
@@ -1332,14 +1339,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pEJTZJuGi+tZjg0JiwACbS8Yj3Ba1SyJM5cSUGkYKqM=
+			l1movWLwWVbY2HVqQWDXsLMmvNwgLYR+sjocCUljK/M=
 			</data>
 		</dict>
 		<key>MonoBundle/Test2.pdb</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			r6w/O/Amcnyb0SUagrxrNBKM6d9Qu2fFs1TTmL6T+zY=
+			SqKOL9dbEHU8DQK3BDmhmhSAg5CqoROWA95Bam6zsqg=
 			</data>
 		</dict>
 		<key>MonoBundle/WindowsBase.dll</key>
@@ -1353,7 +1360,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+reB9acILN45yM8rVZABg6SKsiHr0HtiTLi18fMLHdY=
+			sRj9aLDIhNbQNIyLXqrwt/R6i3w0GT4bKt9gFFU2C6o=
 			</data>
 		</dict>
 		<key>MonoBundle/ar/Microsoft.Maui.Controls.resources.dll</key>

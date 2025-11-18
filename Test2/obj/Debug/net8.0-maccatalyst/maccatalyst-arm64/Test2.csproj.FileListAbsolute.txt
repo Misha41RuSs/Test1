@@ -1,6 +1,7 @@
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Test2.runtimeconfig.json
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Test2.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Test2.pdb
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/CommunityToolkit.Mvvm.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Microsoft.Extensions.Configuration.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Microsoft.Extensions.Configuration.Abstractions.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Microsoft.Extensions.DependencyInjection.dll

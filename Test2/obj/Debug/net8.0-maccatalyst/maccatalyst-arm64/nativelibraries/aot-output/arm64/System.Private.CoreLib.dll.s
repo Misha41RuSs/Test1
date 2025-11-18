@@ -50474,7 +50474,7 @@ _mono_aot_file_info:
 	.long 0,0,0,296,296,296,296,296
 	.long 296,0,0,0,0,0,0,24
 	.long 24,60,24,0,24
-	.byte 69,63,139,53,130,214,117,13,140,120,112,132,136,129,27,9
+	.byte 227,61,228,7,252,6,8,176,10,150,192,74,143,226,196,134
 	.globl _mono_aot_module_System_Private_CoreLib_info
 	.align 3
 _mono_aot_module_System_Private_CoreLib_info:

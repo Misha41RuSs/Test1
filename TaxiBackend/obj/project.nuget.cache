@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "1iJpggFRb5A=",
+  "dgSpecHash": "ogAqGm9RQCs=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Mikhail\\source\\repos\\Test2\\TaxiBackend\\TaxiBackend.csproj",
+  "projectFilePath": "/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBackend/TaxiBackend.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Mikhail\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.16\\microsoft.dotnet.ilcompiler.8.0.16.nupkg.sha512",
-    "C:\\Users\\Mikhail\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.16\\microsoft.net.illink.tasks.8.0.16.nupkg.sha512",
-    "C:\\Users\\Mikhail\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.16\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.16.nupkg.sha512"
+    "/Users/misha/.nuget/packages/microsoft.dotnet.ilcompiler/8.0.20/microsoft.dotnet.ilcompiler.8.0.20.nupkg.sha512",
+    "/Users/misha/.nuget/packages/microsoft.net.illink.tasks/8.0.20/microsoft.net.illink.tasks.8.0.20.nupkg.sha512",
+    "/Users/misha/.nuget/packages/runtime.osx-arm64.microsoft.dotnet.ilcompiler/8.0.20/runtime.osx-arm64.microsoft.dotnet.ilcompiler.8.0.20.nupkg.sha512"
   ],
   "logs": []
 }

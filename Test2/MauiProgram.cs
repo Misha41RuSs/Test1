@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
+using Test2.Views;
 
 namespace Test2
 {
@@ -14,6 +15,12 @@ namespace Test2
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
                 });
+
+            // Register services
+            builder.Services.AddTransient<LoginPage>();
+            builder.Services.AddTransient<MainDashboardPage>();
+            builder.Services.AddTransient<ChatPage>();
+            builder.Services.AddTransient<RatingPage>();
 
 #if DEBUG
     		builder.Logging.AddDebug();

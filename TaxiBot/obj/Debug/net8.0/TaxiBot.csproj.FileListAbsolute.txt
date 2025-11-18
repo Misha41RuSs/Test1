@@ -1,19 +1,38 @@
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\TaxiBot.csproj.AssemblyReference.cache
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\TaxiBot.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\TaxiBot.AssemblyInfoInputs.cache
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\TaxiBot.AssemblyInfo.cs
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\TaxiBot.csproj.CoreCompileInputs.cache
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\TaxiBot.sourcelink.json
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\bin\Debug\net8.0\TaxiBot.exe
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\bin\Debug\net8.0\TaxiBot.deps.json
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\bin\Debug\net8.0\TaxiBot.runtimeconfig.json
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\bin\Debug\net8.0\TaxiBot.dll
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\bin\Debug\net8.0\TaxiBot.pdb
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\bin\Debug\net8.0\Newtonsoft.Json.dll
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\bin\Debug\net8.0\Telegram.Bot.dll
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\TaxiBot.csproj.Up2Date
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\TaxiBot.dll
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\refint\TaxiBot.dll
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\TaxiBot.pdb
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\TaxiBot.genruntimeconfig.cache
-C:\Users\Mikhail\source\repos\Test2\TaxiBot\obj\Debug\net8.0\ref\TaxiBot.dll
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/TaxiBot.csproj.AssemblyReference.cache
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/TaxiBot.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/TaxiBot.AssemblyInfoInputs.cache
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/TaxiBot.AssemblyInfo.cs
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/TaxiBot.csproj.CoreCompileInputs.cache
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/TaxiBot.sourcelink.json
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/bin/Debug/net8.0/TaxiBot.exe
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/bin/Debug/net8.0/TaxiBot.deps.json
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/bin/Debug/net8.0/TaxiBot.runtimeconfig.json
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/bin/Debug/net8.0/TaxiBot.dll
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/bin/Debug/net8.0/TaxiBot.pdb
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/bin/Debug/net8.0/Newtonsoft.Json.dll
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/bin/Debug/net8.0/Telegram.Bot.dll
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/TaxiBot.csproj.Up2Date
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/TaxiBot.dll
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/refint/TaxiBot.dll
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/TaxiBot.pdb
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/TaxiBot.genruntimeconfig.cache
+C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/ref/TaxiBot.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/bin/Debug/net8.0/TaxiBot
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/bin/Debug/net8.0/TaxiBot.deps.json
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/bin/Debug/net8.0/TaxiBot.runtimeconfig.json
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/bin/Debug/net8.0/TaxiBot.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/bin/Debug/net8.0/TaxiBot.pdb
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/bin/Debug/net8.0/Newtonsoft.Json.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/bin/Debug/net8.0/Telegram.Bot.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.csproj.AssemblyReference.cache
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.GeneratedMSBuildEditorConfig.editorconfig
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.AssemblyInfoInputs.cache
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.AssemblyInfo.cs
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.csproj.CoreCompileInputs.cache
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.sourcelink.json
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.csproj.Up2Date
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/refint/TaxiBot.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.pdb
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.genruntimeconfig.cache
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/ref/TaxiBot.dll

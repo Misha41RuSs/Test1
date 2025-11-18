@@ -1,32 +1,26 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Mikhail\\source\\repos\\Test2\\TaxiBot\\TaxiBot.csproj": {}
+    "/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/TaxiBot.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Mikhail\\source\\repos\\Test2\\TaxiBot\\TaxiBot.csproj": {
+    "/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/TaxiBot.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Mikhail\\source\\repos\\Test2\\TaxiBot\\TaxiBot.csproj",
+        "projectUniqueName": "/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/TaxiBot.csproj",
         "projectName": "TaxiBot",
-        "projectPath": "C:\\Users\\Mikhail\\source\\repos\\Test2\\TaxiBot\\TaxiBot.csproj",
-        "packagesPath": "C:\\Users\\Mikhail\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Mikhail\\source\\repos\\Test2\\TaxiBot\\obj\\",
+        "projectPath": "/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/TaxiBot.csproj",
+        "packagesPath": "/Users/misha/.nuget/packages/",
+        "outputPath": "/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\Mikhail\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/Users/misha/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
+          "/usr/local/share/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -44,8 +38,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -72,7 +65,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
