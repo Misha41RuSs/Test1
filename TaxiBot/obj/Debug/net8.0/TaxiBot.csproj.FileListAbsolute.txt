@@ -36,3 +36,6 @@ C:/Users/Mikhail/source/repos/Test2/TaxiBot/obj/Debug/net8.0/ref/TaxiBot.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.pdb
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/TaxiBot.genruntimeconfig.cache
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/obj/Debug/net8.0/ref/TaxiBot.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/TaxiBot/bin/Debug/net8.0/Npgsql.dll

@@ -2,279 +2,240 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Test2.Views.RatingPage"
-             Title="Rate"
-             BackgroundColor="#F5F5F5">
+             Title="Rate">
+
+    <!-- Desktop-optimized rating page -->
+    <Grid ColumnDefinitions="*,700,*" RowDefinitions="*,Auto,*" BackgroundColor="#F0F4F8">
+        
+        <Border Grid.Column="1" Grid.Row="1"
+                BackgroundColor="White"
+                Padding="40"
+                StrokeThickness="0"
+                Shadow="{Shadow Brush=Black, Opacity=0.1, Radius=20, Offset='0,5'}">
+            <Border.StrokeShape>
+                <RoundRectangle CornerRadius="16"/>
+            </Border.StrokeShape>
 
     <ScrollView>
-        <StackLayout Padding="30" Spacing="30">
+                <VerticalStackLayout Spacing="30">
             
             <!-- Header -->
-            <Frame BackgroundColor="#2E7D32" 
-                   CornerRadius="15" 
-                   Padding="20" 
-                   HasShadow="True">
-                <StackLayout>
+                    <VerticalStackLayout Spacing="12" HorizontalOptions="Center">
+                        <Border WidthRequest="80"
+                                HeightRequest="80"
+                                HorizontalOptions="Center"
+                                Background="{StaticResource BadgeGradientBrush}"
+                                StrokeShape="Ellipse">
                     <Label Text="⭐" 
                            FontSize="40" 
-                           HorizontalOptions="Center"/>
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center"/>
+                        </Border>
                     
                     <Label Text="{Binding RatingTitle}" 
                            FontSize="24" 
                            FontAttributes="Bold" 
-                           TextColor="White" 
-                           HorizontalOptions="Center"/>
+                               TextColor="{StaticResource Primary}"
+                               HorizontalTextAlignment="Center"/>
                     
-                    <Label Text="Rate your experience" 
-                           FontSize="16" 
-                           TextColor="White" 
-                           HorizontalOptions="Center" 
-                           Margin="0,5,0,0"/>
-                </StackLayout>
-            </Frame>
+                        <Label Text="Оцените качество обслуживания"
+                               FontSize="14"
+                               TextColor="{StaticResource Gray500}"
+                               HorizontalTextAlignment="Center"/>
+                    </VerticalStackLayout>
 
-            <!-- Rating Stars -->
-            <Frame BackgroundColor="White" 
-                   CornerRadius="15" 
-                   Padding="30" 
-                   HasShadow="True">
-                <StackLayout Spacing="20">
-                    
-                    <Label Text="Overall Rating" 
-                           FontSize="18" 
+                    <!-- Overall Rating -->
+                    <Border BackgroundColor="#F8F9FA"
+                            Padding="25"
+                            StrokeThickness="0">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="12"/>
+                        </Border.StrokeShape>
+                        <VerticalStackLayout Spacing="15">
+                            <Label Text="Общая оценка"
+                           FontSize="16" 
                            FontAttributes="Bold" 
-                           TextColor="#333" 
-                           HorizontalOptions="Center"/>
+                                   TextColor="{StaticResource Gray900}"
+                                   HorizontalTextAlignment="Center"/>
                     
-                    <StackLayout Orientation="Horizontal" 
-                                 HorizontalOptions="Center" 
-                                 Spacing="10">
+                            <HorizontalStackLayout HorizontalOptions="Center" Spacing="8">
                         <Button x:Name="Star1" 
                                 Text="☆" 
-                                FontSize="30" 
+                                        FontSize="40"
+                                        WidthRequest="60"
+                                        HeightRequest="60"
                                 BackgroundColor="Transparent" 
-                                TextColor="#FFD700" 
+                                        TextColor="{StaticResource AccentOrange}"
                                 Clicked="OnStarClicked" 
                                 CommandParameter="1"/>
                         <Button x:Name="Star2" 
                                 Text="☆" 
-                                FontSize="30" 
+                                        FontSize="40"
+                                        WidthRequest="60"
+                                        HeightRequest="60"
                                 BackgroundColor="Transparent" 
-                                TextColor="#FFD700" 
+                                        TextColor="{StaticResource AccentOrange}"
                                 Clicked="OnStarClicked" 
                                 CommandParameter="2"/>
                         <Button x:Name="Star3" 
                                 Text="☆" 
-                                FontSize="30" 
+                                        FontSize="40"
+                                        WidthRequest="60"
+                                        HeightRequest="60"
                                 BackgroundColor="Transparent" 
-                                TextColor="#FFD700" 
+                                        TextColor="{StaticResource AccentOrange}"
                                 Clicked="OnStarClicked" 
                                 CommandParameter="3"/>
                         <Button x:Name="Star4" 
                                 Text="☆" 
-                                FontSize="30" 
+                                        FontSize="40"
+                                        WidthRequest="60"
+                                        HeightRequest="60"
                                 BackgroundColor="Transparent" 
-                                TextColor="#FFD700" 
+                                        TextColor="{StaticResource AccentOrange}"
                                 Clicked="OnStarClicked" 
                                 CommandParameter="4"/>
                         <Button x:Name="Star5" 
                                 Text="☆" 
-                                FontSize="30" 
+                                        FontSize="40"
+                                        WidthRequest="60"
+                                        HeightRequest="60"
                                 BackgroundColor="Transparent" 
-                                TextColor="#FFD700" 
+                                        TextColor="{StaticResource AccentOrange}"
                                 Clicked="OnStarClicked" 
                                 CommandParameter="5"/>
-                    </StackLayout>
+                            </HorizontalStackLayout>
                     
                     <Label x:Name="RatingLabel" 
-                           Text="Tap a star to rate" 
-                           FontSize="16" 
-                           TextColor="#666" 
-                           HorizontalOptions="Center"/>
-                </StackLayout>
-            </Frame>
+                                   Text="Нажмите на звезду для оценки"
+                                   FontSize="13"
+                                   TextColor="{StaticResource Gray500}"
+                                   HorizontalTextAlignment="Center"/>
+                        </VerticalStackLayout>
+                    </Border>
 
             <!-- Rating Categories -->
-            <Frame BackgroundColor="White" 
-                   CornerRadius="15" 
-                   Padding="20" 
-                   HasShadow="True">
-                <StackLayout Spacing="15">
-                    
-                    <Label Text="Rate by Category" 
-                           FontSize="18" 
+                    <VerticalStackLayout Spacing="15">
+                        <Label Text="Детальная оценка"
+                               FontSize="16"
                            FontAttributes="Bold" 
-                           TextColor="#333"/>
+                               TextColor="{StaticResource Gray900}"/>
                     
                     <!-- Punctuality -->
-                    <StackLayout>
-                        <Label Text="Punctuality" 
-                               FontSize="16" 
-                               TextColor="#333"/>
-                        <StackLayout Orientation="Horizontal" 
-                                     Spacing="5">
-                            <Button x:Name="Punct1" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Punct1"/>
-                            <Button x:Name="Punct2" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Punct2"/>
-                            <Button x:Name="Punct3" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Punct3"/>
-                            <Button x:Name="Punct4" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Punct4"/>
-                            <Button x:Name="Punct5" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Punct5"/>
-                        </StackLayout>
-                    </StackLayout>
+                        <Grid ColumnDefinitions="180,*" ColumnSpacing="15" RowSpacing="0">
+                            <Label Grid.Column="0"
+                                   Text="Пунктуальность"
+                                   FontSize="14"
+                                   TextColor="{StaticResource Gray700}"
+                                   VerticalOptions="Center"/>
+                            <HorizontalStackLayout Grid.Column="1" Spacing="4">
+                                <Button x:Name="Punct1" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Punct1"/>
+                                <Button x:Name="Punct2" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Punct2"/>
+                                <Button x:Name="Punct3" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Punct3"/>
+                                <Button x:Name="Punct4" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Punct4"/>
+                                <Button x:Name="Punct5" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Punct5"/>
+                            </HorizontalStackLayout>
+                        </Grid>
 
                     <!-- Service Quality -->
-                    <StackLayout>
-                        <Label Text="Service Quality" 
-                               FontSize="16" 
-                               TextColor="#333"/>
-                        <StackLayout Orientation="Horizontal" 
-                                     Spacing="5">
-                            <Button x:Name="Service1" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Service1"/>
-                            <Button x:Name="Service2" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Service2"/>
-                            <Button x:Name="Service3" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Service3"/>
-                            <Button x:Name="Service4" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Service4"/>
-                            <Button x:Name="Service5" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Service5"/>
-                        </StackLayout>
-                    </StackLayout>
+                        <Grid ColumnDefinitions="180,*" ColumnSpacing="15" RowSpacing="0">
+                            <Label Grid.Column="0"
+                                   Text="Качество обслуживания"
+                                   FontSize="14"
+                                   TextColor="{StaticResource Gray700}"
+                                   VerticalOptions="Center"/>
+                            <HorizontalStackLayout Grid.Column="1" Spacing="4">
+                                <Button x:Name="Service1" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Service1"/>
+                                <Button x:Name="Service2" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Service2"/>
+                                <Button x:Name="Service3" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Service3"/>
+                                <Button x:Name="Service4" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Service4"/>
+                                <Button x:Name="Service5" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Service5"/>
+                            </HorizontalStackLayout>
+                        </Grid>
 
                     <!-- Communication -->
-                    <StackLayout>
-                        <Label Text="Communication" 
-                               FontSize="16" 
-                               TextColor="#333"/>
-                        <StackLayout Orientation="Horizontal" 
-                                     Spacing="5">
-                            <Button x:Name="Comm1" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Comm1"/>
-                            <Button x:Name="Comm2" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Comm2"/>
-                            <Button x:Name="Comm3" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Comm3"/>
-                            <Button x:Name="Comm4" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Comm4"/>
-                            <Button x:Name="Comm5" 
-                                    Text="☆" 
-                                    FontSize="20" 
-                                    BackgroundColor="Transparent" 
-                                    TextColor="#FFD700" 
-                                    Clicked="OnCategoryStarClicked" 
-                                    CommandParameter="Comm5"/>
-                        </StackLayout>
-                    </StackLayout>
-                </StackLayout>
-            </Frame>
+                        <Grid ColumnDefinitions="180,*" ColumnSpacing="15" RowSpacing="0">
+                            <Label Grid.Column="0"
+                                   Text="Коммуникация"
+                                   FontSize="14"
+                                   TextColor="{StaticResource Gray700}"
+                                   VerticalOptions="Center"/>
+                            <HorizontalStackLayout Grid.Column="1" Spacing="4">
+                                <Button x:Name="Comm1" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Comm1"/>
+                                <Button x:Name="Comm2" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Comm2"/>
+                                <Button x:Name="Comm3" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Comm3"/>
+                                <Button x:Name="Comm4" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Comm4"/>
+                                <Button x:Name="Comm5" Text="☆" FontSize="24" WidthRequest="40" HeightRequest="40"
+                                        BackgroundColor="Transparent" TextColor="{StaticResource AccentOrange}"
+                                        Clicked="OnCategoryStarClicked" CommandParameter="Comm5"/>
+                            </HorizontalStackLayout>
+                        </Grid>
+                    </VerticalStackLayout>
 
             <!-- Comments -->
-            <Frame BackgroundColor="White" 
-                   CornerRadius="15" 
-                   Padding="20" 
-                   HasShadow="True">
-                <StackLayout Spacing="15">
-                    
-                    <Label Text="Comments" 
-                           FontSize="18" 
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="Комментарий (необязательно)"
+                               FontSize="14"
                            FontAttributes="Bold" 
-                           TextColor="#333"/>
+                               TextColor="{StaticResource Gray700}"/>
                     
+                        <Border BackgroundColor="#F5F8FA"
+                                Padding="16"
+                                StrokeThickness="1"
+                                Stroke="{StaticResource Gray200}">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="8"/>
+                            </Border.StrokeShape>
                     <Editor x:Name="CommentsEditor"
-                            Placeholder="Share your experience..."
-                            BackgroundColor="#F8F9FA"
-                            TextColor="#333"
-                            PlaceholderColor="#999"
+                                    Placeholder="Поделитесь своими впечатлениями..."
+                                    BackgroundColor="Transparent"
+                                    TextColor="{StaticResource Gray900}"
+                                    PlaceholderColor="{StaticResource Gray400}"
+                                    FontSize="14"
                             HeightRequest="100"/>
-                </StackLayout>
-            </Frame>
+                        </Border>
+                    </VerticalStackLayout>
 
             <!-- Submit Button -->
             <Button x:Name="SubmitButton"
-                    Text="Submit Rating"
-                    BackgroundColor="#2E7D32"
-                    TextColor="White"
-                    FontSize="18"
+                            Text="Отправить оценку"
+                            HeightRequest="50"
+                            FontSize="16"
                     FontAttributes="Bold"
-                    CornerRadius="25"
-                    HeightRequest="50"
+                            Margin="0,10,0,0"
                     Clicked="OnSubmitRatingClicked"/>
 
-        </StackLayout>
+                </VerticalStackLayout>
     </ScrollView>
+        </Border>
+    </Grid>
 
 </ContentPage>

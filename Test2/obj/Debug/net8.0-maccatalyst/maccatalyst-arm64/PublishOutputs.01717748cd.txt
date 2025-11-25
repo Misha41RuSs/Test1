@@ -50,6 +50,7 @@
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/Microsoft.Maui.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/Microsoft.Maui.Essentials.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/Microsoft.Maui.Graphics.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/Npgsql.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/Test2.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/Microsoft.CSharp.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../Test2.app/Contents/MonoBundle/Microsoft.VisualBasic.Core.dll

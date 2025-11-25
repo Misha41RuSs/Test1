@@ -208,6 +208,13 @@
 			4Bvtj2RnIMWYeWQRnE9f6zavuH+MMjZGbwAjwxm4hJU=
 			</data>
 		</dict>
+		<key>MonoBundle/Npgsql.dll</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			HBWlWk+2REykqiLgcPHRz0/V6XIz8Orh/u9y4gO0ock=
+			</data>
+		</dict>
 		<key>MonoBundle/System.AppContext.dll</key>
 		<dict>
 			<key>hash2</key>
@@ -1339,14 +1346,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			l1movWLwWVbY2HVqQWDXsLMmvNwgLYR+sjocCUljK/M=
+			Pqq4JfxJeAExPrHjsTD06iTciQ+CmJQsaRbW9Ftdp1E=
 			</data>
 		</dict>
 		<key>MonoBundle/Test2.pdb</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SqKOL9dbEHU8DQK3BDmhmhSAg5CqoROWA95Bam6zsqg=
+			4W3UPwk/l+fNxLyaFlS9KxNSGnBiHpxxPUxTSFm625Q=
 			</data>
 		</dict>
 		<key>MonoBundle/WindowsBase.dll</key>
@@ -1360,7 +1367,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sRj9aLDIhNbQNIyLXqrwt/R6i3w0GT4bKt9gFFU2C6o=
+			z1/j7oHoCHscd16hj8DpC7P5PwH09D1ZPfuBeC9UPPQ=
 			</data>
 		</dict>
 		<key>MonoBundle/ar/Microsoft.Maui.Controls.resources.dll</key>

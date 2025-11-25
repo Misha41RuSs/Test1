@@ -17,6 +17,7 @@
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Microsoft.Maui.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Microsoft.Maui.Essentials.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Microsoft.Maui.Graphics.dll
+/Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Npgsql.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/ar/Microsoft.Maui.Controls.resources.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/ca/Microsoft.Maui.Controls.resources.dll
 /Users/misha/Documents/Вуз/3 курс/Interfaces/Test1/Test2/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/cs/Microsoft.Maui.Controls.resources.dll

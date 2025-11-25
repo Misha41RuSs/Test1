@@ -2,218 +2,359 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Test2.Views.MainDashboardPage"
-             Title="Taxi Service Dashboard"
-             BackgroundColor="#F5F5F5">
+             Title="Taxi Service Dashboard">
 
-    <Grid RowDefinitions="Auto,*" ColumnDefinitions="*,*">
+    <!-- Desktop dashboard with proper columns -->
+    <Grid RowDefinitions="Auto,Auto,*" Padding="20" RowSpacing="20" BackgroundColor="#F0F4F8">
         
-        <!-- Header -->
-        <Frame Grid.Row="0" Grid.ColumnSpan="2" 
-               BackgroundColor="#2E7D32" 
-               CornerRadius="0" 
-               Padding="20,15"
-               HasShadow="True">
-            <Grid ColumnDefinitions="Auto,*,Auto">
-                <Label Grid.Column="0" 
-                       Text="🚕" 
+        <!-- Header with logout button on the right -->
+        <Grid Grid.Row="0" ColumnDefinitions="Auto,*,Auto" ColumnSpacing="20">
+            <Border Grid.Column="0"
+                    WidthRequest="50" 
+                    HeightRequest="50"
+                    Background="{StaticResource BadgeGradientBrush}"
+                    StrokeShape="Ellipse">
+                <Label Text="🚕" 
                        FontSize="24" 
-                       TextColor="White" 
+                       HorizontalOptions="Center"
                        VerticalOptions="Center"/>
-                
-                <Label Grid.Column="1" 
-                       Text="Taxi Service Dashboard" 
-                       FontSize="20" 
+            </Border>
+            
+            <VerticalStackLayout Grid.Column="1" 
+                                 Spacing="2" 
+                                 VerticalOptions="Center">
+                <Label Text="Панель оператора такси"
+                       FontSize="24"
                        FontAttributes="Bold" 
-                       TextColor="White" 
-                       VerticalOptions="Center" 
-                       HorizontalOptions="Center"/>
+                       TextColor="{StaticResource Primary}"/>
+                <Label Text="Сопоставляйте клиентов с водителями"
+                       FontSize="13"
+                       TextColor="{StaticResource Gray500}"/>
+            </VerticalStackLayout>
                 
                 <Button Grid.Column="2" 
-                        Text="Logout" 
-                        BackgroundColor="Transparent" 
-                        TextColor="White" 
-                        BorderColor="White" 
-                        BorderWidth="1" 
-                        CornerRadius="15"
-                        Padding="15,8"
+                    Text="Выход"
+                    WidthRequest="120"
+                    HeightRequest="40"
+                    FontSize="14"
+                    VerticalOptions="Center"
                         Clicked="OnLogoutClicked"/>
             </Grid>
-        </Frame>
 
-        <!-- Clients Section -->
-        <Frame Grid.Row="1" Grid.Column="0" 
-               BackgroundColor="White" 
-               CornerRadius="15" 
-               Padding="15" 
-               Margin="10,10,5,10"
-               HasShadow="True">
-            <StackLayout>
-                <Grid ColumnDefinitions="*,Auto">
-                    <Label Grid.Column="0" 
-                           Text="Clients" 
-                           FontSize="18" 
+        <!-- Stats cards in 4 columns -->
+        <Grid Grid.Row="1" ColumnDefinitions="*,*,*,*" ColumnSpacing="15">
+            <!-- Card 1 -->
+            <Border Grid.Column="0"
+                    BackgroundColor="White" 
+                    Padding="20" 
+                    StrokeThickness="0"
+                    Shadow="{Shadow Brush=Black, Opacity=0.05, Radius=10, Offset='0,2'}">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12"/>
+                </Border.StrokeShape>
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Заказов в ожидании" 
+                           FontSize="13" 
+                           TextColor="{StaticResource Gray500}"/>
+                    <Label Text="5" 
+                           FontSize="32" 
                            FontAttributes="Bold" 
-                           TextColor="#2E7D32"/>
-                    
-                    <Button Grid.Column="1" 
-                            Text="+" 
-                            BackgroundColor="#4CAF50" 
-                            TextColor="White" 
-                            FontSize="16" 
+                           TextColor="{StaticResource AccentOrange}"/>
+                    <Label Text="требуют назначения" 
+                           FontSize="12" 
+                           TextColor="{StaticResource Gray400}"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Card 2 -->
+            <Border Grid.Column="1"
+                    BackgroundColor="White" 
+                    Padding="20" 
+                    StrokeThickness="0"
+                    Shadow="{Shadow Brush=Black, Opacity=0.05, Radius=10, Offset='0,2'}">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12"/>
+                </Border.StrokeShape>
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Свободные водители" 
+                           FontSize="13" 
+                           TextColor="{StaticResource Gray500}"/>
+                    <Label Text="3" 
+                           FontSize="32" 
+                           FontAttributes="Bold" 
+                           TextColor="{StaticResource AccentGreen}"/>
+                    <Label Text="готовы к заказу" 
+                           FontSize="12" 
+                           TextColor="{StaticResource Gray400}"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Card 3 -->
+            <Border Grid.Column="2"
+               BackgroundColor="White" 
+                    Padding="20" 
+                    StrokeThickness="0"
+                    Shadow="{Shadow Brush=Black, Opacity=0.05, Radius=10, Offset='0,2'}">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12"/>
+                </Border.StrokeShape>
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Активные поездки" 
+                           FontSize="13" 
+                           TextColor="{StaticResource Gray500}"/>
+                    <Label Text="7" 
+                           FontSize="32" 
+                           FontAttributes="Bold" 
+                           TextColor="{StaticResource AccentBlue}"/>
+                    <Label Text="в процессе" 
+                           FontSize="12" 
+                           TextColor="{StaticResource Gray400}"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Card 4 -->
+            <Border Grid.Column="3"
+                    BackgroundColor="White" 
+                    Padding="20" 
+                    StrokeThickness="0"
+                    Shadow="{Shadow Brush=Black, Opacity=0.05, Radius=10, Offset='0,2'}">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12"/>
+                </Border.StrokeShape>
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Завершено сегодня" 
+                           FontSize="13" 
+                           TextColor="{StaticResource Gray500}"/>
+                    <Label Text="24" 
+                           FontSize="32" 
                             FontAttributes="Bold"
-                            CornerRadius="15"
-                            WidthRequest="30"
-                            HeightRequest="30"
-                            Clicked="OnAddClientClicked"/>
+                           TextColor="{StaticResource Primary}"/>
+                    <Label Text="↑ +12% от вчера" 
+                           FontSize="12" 
+                           TextColor="{StaticResource AccentGreen}"/>
+                </VerticalStackLayout>
+            </Border>
                 </Grid>
                 
+        <!-- Main content: TWO COLUMNS - Clients LEFT, Drivers RIGHT -->
+        <Grid Grid.Row="2" ColumnDefinitions="1*,1*" ColumnSpacing="20">
+            
+            <!-- LEFT COLUMN: CLIENTS -->
+            <Border Grid.Column="0"
+                    BackgroundColor="White" 
+                    Padding="20" 
+                    StrokeThickness="0"
+                    Shadow="{Shadow Brush=Black, Opacity=0.05, Radius=10, Offset='0,2'}">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12"/>
+                </Border.StrokeShape>
+                
+                <Grid RowDefinitions="Auto,*">
+                    <VerticalStackLayout Grid.Row="0" Spacing="4" Margin="0,0,0,15">
+                        <Label Text="Клиенты (заказы такси)"
+                               FontSize="20"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource Primary}"/>
+                        <Label Text="Выберите клиента, затем назначьте водителя справа"
+                               FontSize="12"
+                               TextColor="{StaticResource Gray500}"/>
+                    </VerticalStackLayout>
+
+                    <ScrollView Grid.Row="1">
                 <CollectionView x:Name="ClientsCollectionView" 
-                                ItemsSource="{Binding Clients}"
-                                Margin="0,10,0,0">
+                                        SelectionMode="Single"
+                                        SelectionChanged="OnClientSelectionChanged">
                     <CollectionView.ItemTemplate>
                         <DataTemplate>
-                            <Grid Padding="10" ColumnDefinitions="Auto,*,Auto,Auto">
-                                <Frame Grid.Column="0" 
-                                       BackgroundColor="#E8F5E8" 
-                                       CornerRadius="20" 
-                                       Padding="8"
-                                       WidthRequest="40"
-                                       HeightRequest="40">
+                                    <Border Padding="16"
+                                            Margin="0,0,0,10"
+                                            BackgroundColor="#F8F9FA"
+                                            StrokeThickness="2"
+                                            Stroke="Transparent">
+                                        <Border.StrokeShape>
+                                            <RoundRectangle CornerRadius="10"/>
+                                        </Border.StrokeShape>
+                                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="12">
+                                            <Border Grid.Column="0"
+                                                    WidthRequest="48" 
+                                                    HeightRequest="48"
+                                                    BackgroundColor="#E8F5E9"
+                                                    StrokeShape="Ellipse">
                                     <Label Text="👤" 
-                                           FontSize="16" 
+                                                       FontSize="24"
                                            HorizontalOptions="Center" 
                                            VerticalOptions="Center"/>
-                                </Frame>
+                                            </Border>
                                 
-                                <StackLayout Grid.Column="1" Margin="10,0">
+                                            <VerticalStackLayout Grid.Column="1" 
+                                                                 Spacing="3" 
+                                                                 VerticalOptions="Center">
                                     <Label Text="{Binding Name}" 
                                            FontSize="16" 
                                            FontAttributes="Bold" 
-                                           TextColor="#333"/>
+                                                       TextColor="{StaticResource Gray900}"/>
                                     <Label Text="{Binding Phone}" 
-                                           FontSize="14" 
-                                           TextColor="#666"/>
+                                                       FontSize="13"
+                                                       TextColor="{StaticResource Gray600}"/>
+                                                <Label Text="{Binding PickupAddress, StringFormat='📍 {0}'}"
+                                                       FontSize="12"
+                                                       TextColor="{StaticResource Primary}"
+                                                       LineBreakMode="TailTruncation"
+                                                       MaxLines="1"/>
+                                                <HorizontalStackLayout Spacing="10">
                                     <Label Text="{Binding Status}" 
                                            FontSize="12" 
+                                                           FontAttributes="Bold"
                                            TextColor="{Binding StatusColor}"/>
-                                </StackLayout>
+                                                    <Label Text="{Binding Fare, StringFormat='💰 {0:F0} ₽'}"
+                                                           FontSize="12"
+                                                           FontAttributes="Bold"
+                                                           TextColor="{StaticResource AccentOrange}"/>
+                                                </HorizontalStackLayout>
+                                            </VerticalStackLayout>
                                 
-                                <Button Grid.Column="2" 
-                                        Text="💬" 
-                                        BackgroundColor="#2196F3" 
-                                        TextColor="White" 
-                                        FontSize="12"
-                                        CornerRadius="15"
-                                        WidthRequest="30"
-                                        HeightRequest="30"
+                                            <VerticalStackLayout Grid.Column="2" 
+                                                                 Spacing="8" 
+                                                                 HorizontalOptions="End" 
+                                                                 VerticalOptions="Center">
+                                                <Button Text="💬" 
+                                                        WidthRequest="44"
+                                                        HeightRequest="44"
+                                                        FontSize="18"
+                                                        Padding="0"
+                                                        CornerRadius="22"
+                                                        BackgroundColor="{StaticResource AccentBlue}"
                                         Clicked="OnChatWithClientClicked"
                                         CommandParameter="{Binding .}"/>
-                                
-                                <Button Grid.Column="3" 
-                                        Text="⭐" 
-                                        BackgroundColor="#FF9800" 
-                                        TextColor="White" 
+                                                <Button x:Name="CancelButton"
+                                                        Text="❌ Отменить"
+                                                        WidthRequest="120"
+                                                        HeightRequest="36"
                                         FontSize="12"
-                                        CornerRadius="15"
-                                        WidthRequest="30"
-                                        HeightRequest="30"
-                                        Clicked="OnRateClientClicked"
-                                        CommandParameter="{Binding .}"/>
+                                                        Padding="8,4"
+                                                        BackgroundColor="{StaticResource Gray200}"
+                                                        TextColor="{StaticResource Gray900}"
+                                                        Clicked="OnCancelClientRideClicked"
+                                                        CommandParameter="{Binding .}">
+                                                    <Button.Triggers>
+                                                        <DataTrigger TargetType="Button" 
+                                                                     Binding="{Binding StatusCode}" 
+                                                                     Value="completed">
+                                                            <Setter Property="IsVisible" Value="False"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger TargetType="Button" 
+                                                                     Binding="{Binding StatusCode}" 
+                                                                     Value="cancelled">
+                                                            <Setter Property="IsVisible" Value="False"/>
+                                                        </DataTrigger>
+                                                    </Button.Triggers>
+                                                </Button>
+                                            </VerticalStackLayout>
                             </Grid>
+                                    </Border>
                         </DataTemplate>
                     </CollectionView.ItemTemplate>
                 </CollectionView>
-            </StackLayout>
-        </Frame>
-
-        <!-- Drivers Section -->
-        <Frame Grid.Row="1" Grid.Column="1" 
-               BackgroundColor="White" 
-               CornerRadius="15" 
-               Padding="15" 
-               Margin="5,10,10,10"
-               HasShadow="True">
-            <StackLayout>
-                <Grid ColumnDefinitions="*,Auto">
-                    <Label Grid.Column="0" 
-                           Text="Drivers" 
-                           FontSize="18" 
-                           FontAttributes="Bold" 
-                           TextColor="#2E7D32"/>
-                    
-                    <Button Grid.Column="1" 
-                            Text="+" 
-                            BackgroundColor="#4CAF50" 
-                            TextColor="White" 
-                            FontSize="16" 
-                            FontAttributes="Bold"
-                            CornerRadius="15"
-                            WidthRequest="30"
-                            HeightRequest="30"
-                            Clicked="OnAddDriverClicked"/>
+                    </ScrollView>
                 </Grid>
+            </Border>
+
+            <!-- RIGHT COLUMN: DRIVERS -->
+            <Border Grid.Column="1"
+                    BackgroundColor="White" 
+                    Padding="20" 
+                    StrokeThickness="0"
+                    Shadow="{Shadow Brush=Black, Opacity=0.05, Radius=10, Offset='0,2'}">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12"/>
+                </Border.StrokeShape>
                 
-                <CollectionView x:Name="DriversCollectionView" 
-                                ItemsSource="{Binding Drivers}"
-                                Margin="0,10,0,0">
+                <Grid RowDefinitions="Auto,*">
+                    <VerticalStackLayout Grid.Row="0" Spacing="4" Margin="0,0,0,15">
+                        <Label Text="Водители"
+                               FontSize="20"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource Primary}"/>
+                        <Label Text="Нажмите 'Назначить' чтобы отправить заказ водителю"
+                               FontSize="12"
+                               TextColor="{StaticResource Gray500}"/>
+                    </VerticalStackLayout>
+
+                    <ScrollView Grid.Row="1">
+                        <CollectionView x:Name="DriversCollectionView">
                     <CollectionView.ItemTemplate>
                         <DataTemplate>
-                            <Grid Padding="10" ColumnDefinitions="Auto,*,Auto,Auto">
-                                <Frame Grid.Column="0" 
+                                    <Border Padding="16"
+                                            Margin="0,0,0,10"
+                                            BackgroundColor="#F8F9FA"
+                                            StrokeThickness="1"
+                                            Stroke="{StaticResource Gray200}">
+                                        <Border.StrokeShape>
+                                            <RoundRectangle CornerRadius="10"/>
+                                        </Border.StrokeShape>
+                                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="12">
+                                            <Border Grid.Column="0"
+                                                    WidthRequest="48" 
+                                                    HeightRequest="48"
                                        BackgroundColor="#E3F2FD" 
-                                       CornerRadius="20" 
-                                       Padding="8"
-                                       WidthRequest="40"
-                                       HeightRequest="40">
+                                                    StrokeShape="Ellipse">
                                     <Label Text="🚗" 
-                                           FontSize="16" 
+                                                       FontSize="24"
                                            HorizontalOptions="Center" 
                                            VerticalOptions="Center"/>
-                                </Frame>
+                                            </Border>
                                 
-                                <StackLayout Grid.Column="1" Margin="10,0">
+                                            <VerticalStackLayout Grid.Column="1" 
+                                                                 Spacing="3" 
+                                                                 VerticalOptions="Center">
                                     <Label Text="{Binding Name}" 
                                            FontSize="16" 
                                            FontAttributes="Bold" 
-                                           TextColor="#333"/>
+                                                       TextColor="{StaticResource Gray900}"/>
                                     <Label Text="{Binding Phone}" 
-                                           FontSize="14" 
-                                           TextColor="#666"/>
+                                                       FontSize="13"
+                                                       TextColor="{StaticResource Gray600}"/>
+                                                <HorizontalStackLayout Spacing="8">
                                     <Label Text="{Binding Status}" 
                                            FontSize="12" 
+                                                           FontAttributes="Bold"
                                            TextColor="{Binding StatusColor}"/>
-                                    <Label Text="{Binding Rating, StringFormat='Rating: {0:F1}'}" 
+                                                    <Label Text="{Binding Rating, StringFormat='⭐ {0:F1}'}"
                                            FontSize="12" 
-                                           TextColor="#FF9800"/>
-                                </StackLayout>
+                                                           TextColor="{StaticResource AccentOrange}"/>
+                                                </HorizontalStackLayout>
+                                            </VerticalStackLayout>
                                 
-                                <Button Grid.Column="2" 
-                                        Text="💬" 
-                                        BackgroundColor="#2196F3" 
-                                        TextColor="White" 
+                                            <VerticalStackLayout Grid.Column="2" 
+                                                                 Spacing="6"
+                                                                 VerticalOptions="Center">
+                                                <Button Text="Назначить"
                                         FontSize="12"
-                                        CornerRadius="15"
-                                        WidthRequest="30"
-                                        HeightRequest="30"
+                                                        Padding="12,6"
+                                                        HeightRequest="32"
+                                                        CornerRadius="16"
+                                                        BackgroundColor="{StaticResource AccentGreen}"
+                                                        Clicked="OnAssignDriverClicked"
+                                                        CommandParameter="{Binding .}"/>
+                                                <Button Text="💬"
+                                                        WidthRequest="70"
+                                                        HeightRequest="32"
+                                                        FontSize="14"
+                                                        Padding="0"
+                                                        CornerRadius="16"
+                                                        BackgroundColor="{StaticResource AccentBlue}"
                                         Clicked="OnChatWithDriverClicked"
                                         CommandParameter="{Binding .}"/>
-                                
-                                <Button Grid.Column="3" 
-                                        Text="⭐" 
-                                        BackgroundColor="#FF9800" 
-                                        TextColor="White" 
-                                        FontSize="12"
-                                        CornerRadius="15"
-                                        WidthRequest="30"
-                                        HeightRequest="30"
-                                        Clicked="OnRateDriverClicked"
-                                        CommandParameter="{Binding .}"/>
+                                            </VerticalStackLayout>
                             </Grid>
+                                    </Border>
                         </DataTemplate>
                     </CollectionView.ItemTemplate>
                 </CollectionView>
-            </StackLayout>
-        </Frame>
+                    </ScrollView>
+                </Grid>
+            </Border>
+        </Grid>
     </Grid>
 
 </ContentPage>
