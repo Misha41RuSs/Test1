@@ -18,6 +18,7 @@ namespace Test2.Views
         private CancellationTokenSource? _loadCts;
         private DateTime _lastUpdateTime = DateTime.MinValue;
         private const int UpdateDebounceMs = 500; // Минимальный интервал между обновлениями
+        private bool _shouldReleaseResources = false;
 
         public MainDashboardPage()
         {
@@ -46,16 +47,38 @@ namespace Test2.Views
         {
             base.OnDisappearing();
 
+            if (_shouldReleaseResources)
+            {
+                CleanupResources();
+            }
+        }
+
+        private void CleanupResources()
+        {
             if (_loadCts != null)
             {
-                _loadCts.Cancel();
+                try
+                {
+                    _loadCts.Cancel();
+                }
+                catch
+                {
+                    // ignore cancel errors
+                }
                 _loadCts.Dispose();
                 _loadCts = null;
             }
 
             if (_listenCts != null)
             {
-                _listenCts.Cancel();
+                try
+                {
+                    _listenCts.Cancel();
+                }
+                catch
+                {
+                    // ignore cancel errors
+                }
                 _listenCts.Dispose();
                 _listenCts = null;
             }
@@ -353,6 +376,8 @@ namespace Test2.Views
             bool result = await DisplayAlert("Logout", "Are you sure you want to logout?", "Yes", "No");
             if (result)
             {
+                _shouldReleaseResources = true;
+                CleanupResources();
                 await Shell.Current.GoToAsync("//LoginPage");
             }
         }
@@ -363,10 +388,22 @@ namespace Test2.Views
             if (sender is Button button && button.CommandParameter is Client client)
             {
                 if (client.ClientGuid.HasValue)
-            {
-                    await Navigation.PushAsync(new ChatPage(client.ClientGuid.Value, client.Name, "Client"));
+                {
+                    var chatPage = new ChatPage(client.ClientGuid.Value, client.Name, "Client");
+                    chatPage.Disappearing += OnChatPageDisappearing;
+                    await Navigation.PushAsync(chatPage);
                 }
             }
+        }
+
+        private void OnChatPageDisappearing(object? sender, EventArgs e)
+        {
+            if (sender is ChatPage chatPage)
+            {
+                chatPage.Disappearing -= OnChatPageDisappearing;
+            }
+
+            MainThread.BeginInvokeOnMainThread(LoadDataAsync);
         }
 
         private async void OnCancelClientRideClicked(object sender, EventArgs e)
@@ -668,3 +705,4 @@ namespace Test2.Views
         }
     }
 }
+

@@ -100,8 +100,8 @@
                                             <Setter Property="Background">
                                                 <Setter.Value>
                                                     <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
-                                                        <GradientStop Color="#1B5E20" Offset="0"/>
-                                                        <GradientStop Color="#2E7D32" Offset="1"/>
+                                                        <GradientStop Color="#C8E6C9" Offset="0"/>
+                                                        <GradientStop Color="#A5D6A7" Offset="1"/>
                                                     </LinearGradientBrush>
                                                 </Setter.Value>
                                             </Setter>
@@ -157,6 +157,8 @@
                         HeightRequest="48"
                         FontSize="15"
                         FontAttributes="Bold"
+                        BackgroundColor="#A5D6A7"
+                        TextColor="#1B5E20"
                         Clicked="OnSendMessageClicked"/>
             </Grid>
         </Border>
